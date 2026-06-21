@@ -1,0 +1,12 @@
+apiVersion: placement.kubernetes-fleet.io/v1
+kind: ClusterResourcePlacement
+metadata:
+  name: fleet-poc-app-placement
+spec:
+  resourceSelectors:
+    - group: ""
+      kind: Namespace
+      version: v1
+      name: fleet-poc-app
+  policy:
+    placementType: PickAll
